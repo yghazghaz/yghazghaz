@@ -4,7 +4,11 @@
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/yghazghaz/yghazghaz/main/assets/grimoire.svg" height="190" alt="five-leaf grimoire" />
+<img src="https://raw.githubusercontent.com/yghazghaz/yghazghaz/main/assets/asta-banner.svg" alt="Asta, demon form" width="100%" />
+
+<sub>Art by Ediplus</sub>
+
+<img src="https://raw.githubusercontent.com/yghazghaz/yghazghaz/main/assets/clover.svg" height="170" alt="five-leaf clover" />
 
 <br/>
 
