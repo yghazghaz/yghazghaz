@@ -6,7 +6,7 @@
 
 <img src="https://raw.githubusercontent.com/yghazghaz/yghazghaz/main/assets/asta-banner.svg" alt="Asta, demon form" width="100%" />
 
-<sub>Art by Ediplus</sub>
+<sub>Art by <a href="https://www.deviantart.com/ediptus">Ediptus</a></sub>
 
 <img src="https://raw.githubusercontent.com/yghazghaz/yghazghaz/main/assets/clover.svg" height="170" alt="five-leaf clover" />
 
