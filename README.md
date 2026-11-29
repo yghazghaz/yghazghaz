@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:2b0a12,100:7f1d1d&height=170&section=header&text=Yousef%20Elghazouly&fontSize=44&fontColor=f5e6ea&animation=twinkling&fontAlignY=40&desc=CS%20student%20%C2%B7%20Egypt&descAlignY=62&descSize=17&descColor=d8b4fe" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0709,55:3b0716,100:7f1d1d&height=150&section=header&text=Yousef%20Elghazouly&fontSize=44&fontColor=f5e6ea&fontAlignY=40&desc=CS%20student%20%C2%B7%20Egypt&descAlignY=64&descSize=17&descColor=d8b4fe&animation=twinkling" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=900&color=ef4444&vCenter=true&width=620&lines=My+magic+is+never+giving+up.;CS+student+in+Egypt;Python+%7C+SQL+%7C+Linux" alt="My magic is never giving up." />
 
@@ -32,4 +32,4 @@ Earlier work: Dart/Flutter and C++ app projects.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f1d1d,100:000000&height=90&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7f1d1d,100:2e1065&height=70&section=footer" width="100%" />
