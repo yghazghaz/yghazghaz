@@ -2,6 +2,10 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0709,55:3b0716,100:7f1d1d&height=150&section=header&text=Yousef%20Elghazouly&fontSize=44&fontColor=f5e6ea&fontAlignY=40&desc=CS%20student%20%C2%B7%20Egypt&descAlignY=64&descSize=17&descColor=d8b4fe&animation=twinkling" width="100%" />
 
+<img src="https://raw.githubusercontent.com/yghazghaz/yghazghaz/main/assets/clover.svg" width="92" alt="five-leaf clover" />
+
+<br/>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=900&color=ef4444&vCenter=true&width=620&lines=My+magic+is+never+giving+up.;CS+student+in+Egypt;Python+%7C+SQL+%7C+Linux" alt="My magic is never giving up." />
 
 <br/>
