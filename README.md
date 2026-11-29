@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0709,55:3b0716,100:7f1d1d&height=150&section=header&text=Yousef%20Elghazouly&fontSize=44&fontColor=f5e6ea&fontAlignY=40&desc=CS%20student%20%C2%B7%20Egypt&descAlignY=64&descSize=17&descColor=d8b4fe&animation=twinkling" width="100%" />
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/yghazghaz/yghazghaz/main/assets/asta-banner.svg" alt="Asta, demon form" width="100%" />
+<img src="https://raw.githubusercontent.com/yghazghaz/yghazghaz/main/assets/profile-banner.svg" alt="Yousef Elghazouly, Asta demon form" width="100%" />
 
 <sub>Art by <a href="https://www.deviantart.com/ediptus">Ediptus</a></sub>
 
