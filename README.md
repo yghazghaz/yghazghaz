@@ -4,9 +4,7 @@
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/yghazghaz/yghazghaz/main/assets/sword.svg" height="165" alt="anti-magic sword" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/yghazghaz/yghazghaz/main/assets/grimoire.svg" height="165" alt="five-leaf grimoire" />
+<img src="https://raw.githubusercontent.com/yghazghaz/yghazghaz/main/assets/grimoire.svg" height="190" alt="five-leaf grimoire" />
 
 <br/>
 
